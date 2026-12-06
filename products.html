@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tindahan ni Aling Nena - your friendly neighborhood sari-sari store in Davao Oriental.">
+  <title>Products | Tindahan ni Aling Nena</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">🏪 Tindahan ni Aling Nena</a>
+    <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="main-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html" aria-current="page">Products</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button id="theme-btn" aria-label="Switch light or dark theme">🌙</button>
+  </header>
+  <main>
+    <section class="content">
+      <h1>What We Sell</h1>
+      <p>Tap a category to filter the list.</p>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="food">Food</button>
+        <button class="filter" data-filter="drinks">Drinks</button>
+        <button class="filter" data-filter="load">Load</button>
+      </div>
+      <div class="table-wrap">
+      <table id="product-table">
+        <caption>Sample price list (prices may change)</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Category</th><th scope="col">Price</th></tr></thead>
+        <tbody>
+          <tr data-cat="food"><td>Rice (1 kilo)</td><td>Food</td><td>₱55</td></tr>
+          <tr data-cat="food"><td>Sardines (small can)</td><td>Food</td><td>₱25</td></tr>
+          <tr data-cat="food"><td>Instant noodles</td><td>Food</td><td>₱15</td></tr>
+          <tr data-cat="drinks"><td>Bottled water (500ml)</td><td>Drinks</td><td>₱15</td></tr>
+          <tr data-cat="drinks"><td>3-in-1 coffee sachet</td><td>Drinks</td><td>₱8</td></tr>
+          <tr data-cat="load"><td>Mobile load (₱20 up)</td><td>Load</td><td>₱20+</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h2>Featured</h2>
+      <div class="gallery">
+        <figure><img src="images/rice.svg" alt="Sack of rice" width="160" height="160" loading="lazy"><figcaption>Rice</figcaption></figure>
+        <figure><img src="images/can.svg" alt="Canned sardines" width="160" height="160" loading="lazy"><figcaption>Canned goods</figcaption></figure>
+        <figure><img src="images/drink.svg" alt="Bottle of water" width="160" height="160" loading="lazy"><figcaption>Drinks</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Tindahan ni Aling Nena &middot; Mati, Davao Oriental &middot; Made for ITP100 Final Lab</p>
+  </footer>
+</body>
+</html>
